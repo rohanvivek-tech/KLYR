@@ -18,3 +18,6 @@ desktop.ini
 supabase/.temp/
 
 .vercel
+
+# Design experiment copies (not part of the live site)
+variants/
